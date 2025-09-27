@@ -1,0 +1,50 @@
+<annotation>
+	<folder>VAL</folder>
+	<filename> 6.jpg</filename>
+	<path>/Users/andreaender/Downloads/VAL/ 6.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>4928</width>
+		<height>3280</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>GOOD</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>1001</xmin>
+			<ymin>740</ymin>
+			<xmax>2353</xmax>
+			<ymax>2271</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>GOOD</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>1811</xmin>
+			<ymin>1819</ymin>
+			<xmax>3011</xmax>
+			<ymax>3061</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>GOOD</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>2385</xmin>
+			<ymin>693</ymin>
+			<xmax>3648</xmax>
+			<ymax>2229</ymax>
+		</bndbox>
+	</object>
+</annotation>

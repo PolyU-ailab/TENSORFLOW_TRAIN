@@ -1,0 +1,26 @@
+<annotation>
+	<folder>Strawberry</folder>
+	<filename>51.jpg</filename>
+	<path>/Users/andreaender/Downloads/Strawberry/51.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>600</width>
+		<height>902</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>GOOD</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>228</xmin>
+			<ymin>324</ymin>
+			<xmax>425</xmax>
+			<ymax>587</ymax>
+		</bndbox>
+	</object>
+</annotation>
